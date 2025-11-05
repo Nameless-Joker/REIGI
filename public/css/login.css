@@ -276,12 +276,12 @@ main[aria-label="Forgot Password Form"] form button[type="submit"] {
 
 /* Ensure button spacing matches layout */
 main[aria-label="University of Rizal System Email Verification Form"] form button.submit-btn {
-  margin-top: 5px;
+  margin-top: 1px;
 }
 
 /* Only for Enter Email page (margin between h1 and textbox)*/
 main[aria-label="University of Rizal System Email Verification Form"] h1 {
-  margin-bottom: -2.9rem !important;
+  margin-bottom: -8rem !important;
 }
 
 /* success/error messages */

@@ -177,11 +177,11 @@ body {
 }
 
 .subtitle {
-  font-size: 20px;
   color: #2C2C2C;
   line-height: 100%;
   letter-spacing: 0%;
-  font-weight: 600;
+  font-weight: 500;
+  margin-bottom: 2.5rem;
 }
 
 .card-right {
